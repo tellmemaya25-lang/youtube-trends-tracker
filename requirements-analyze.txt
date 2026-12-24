@@ -1,0 +1,3 @@
+bertopic
+sentence-transformers
+pandas
