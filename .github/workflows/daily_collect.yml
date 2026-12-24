@@ -28,7 +28,7 @@ jobs:
       - name: Collect daily trending snapshot
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          REGION_CODE: "US"
+          REGION_CODE: "PH"
         run: python collect_trending.py
 
       - name: Commit and push updated CSV
