@@ -1,0 +1,27 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & virtualenvs
+.env
+.env.*
+venv/
+.venv/
+env/
+ENV/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keep collected trending history tracked
+!data/
+!data/trending_history.csv
