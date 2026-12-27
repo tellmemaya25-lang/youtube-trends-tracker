@@ -1,28 +1,28 @@
 # YouTube Trends — Latest BERTopic Report
 
-- **Generated (UTC):** `2026-12-26T06:25:25Z`
-- **Videos analyzed:** `597` across `3` day(s)
+- **Generated (UTC):** `2026-12-27T06:15:56Z`
+- **Videos analyzed:** `796` across `4` day(s)
 - **Topics found (excluding outliers):** `65`
 
 ## Top Topics by Total Views
 
 | Topic | Keywords | Videos | Total Views | Avg Views | Sample Title |
 | ---: | --- | ---: | ---: | ---: | --- |
-| 1 | minecraft tagalog, pranks, cash nico, pov, minecraft tankdemic | 47 | 152,019,676 | 3,234,461 | TankDemic and Mizumi Got SCARY MAN FROM THE WINDOW on a Hidden Camera in Minecraft! ( Tagalog ) |
-| 46 | unstable, minecraft war, nether vs, 000 player, server lifesteal | 5 | 63,492,941 | 12,698,588 | 100,000 Player Minecraft War: Nether VS Overworld |
-| 6 | roblox glitch, glitch plays, itsupaw, swearing, gameplay fun | 10 | 52,552,744 | 5,255,274 | The Legend of Zelda – Official Trailer |
-| 0 | opm, reggae, para bang, bakit, mariah deborah | 73 | 50,072,115 | 685,919 | LANY - Stuck (Official Music Video) |
-| 26 | gamedev indie, game devlog, gamedev, indie, danidev | 7 | 45,827,236 | 6,546,748 | I Secretly Made a Viral Game |
-| 16 | tyler snowi, funny moments, toilet 83, episode, moments tyler | 9 | 40,488,259 | 4,498,695 | ONE PIECE FILM GOD VALLEY Teaser Trailer |
-| 9 | blox, blox fruits, admin, venom rework, fruits update | 10 | 29,112,363 | 2,911,236 | VENOM REWORK TRAILER + SHOWCASE \| Blox Fruits |
-| 33 | 오토마치, gumi kasane, mv dexx, ex official, abm 귀귀 | 6 | 26,421,072 | 4,403,512 | [MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미) |
-| 4 | anime, fan girls, demon girl, brookhaven funnyroblox, zombie | 15 | 24,974,853 | 1,664,990 | Never Kill This Ragdoll.. |
-| 30 | m8 wildcard, world championship, mlbb m8, esports mlbb, finals battle | 6 | 21,476,715 | 3,579,452 | Minecraft Speedrunner VS 6 Hunters FINALE REMATCH |
-| 42 | openings gothamchess, gothamchess vienna, gothamchess caro, london gothamchess, kann gothamchess | 6 | 20,528,556 | 3,421,426 | Hollow Knight: Silksong - Steelslayer Teaser |
-| 28 | coc, winter hunt, kubz scouts, christmas horror, clans attacks | 7 | 19,858,973 | 2,836,996 | ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7 |
-| 38 | roblox foltyn, family roblox, ball roblox, family blade, family foltyn | 6 | 18,282,146 | 3,047,024 | ROBLOX THE HOB! |
-| 11 | holy night, irish, celtic christmas, gaelic whispers, carols | 10 | 14,372,609 | 1,437,261 | O Holy Night – A Powerful & Heavenly Christmas Worship Song |
-| 2 | want christmas, sana ngayong, mari, ariel rivera, christmas lyrics | 32 | 14,349,120 | 448,410 | Paskong Pinoy 2027 🎁 Tagalog Christmas Medley Nonstop 🎅 Timeless Filipino Holiday Songs |
+| 0 | aphmau, glitch, minecraft minecraft, block, roblox tagalog | 148 | 291,831,492 | 1,971,834 | The Legend of Zelda – Official Trailer |
+| 1 | reggae, para bang, tagalog, mariah deborah, sana | 129 | 83,700,755 | 648,843 | Paskong Pinoy 2027 🎁 Tagalog Christmas Medley Nonstop 🎅 Timeless Filipino Holiday Songs |
+| 34 | minecraft server, minecraft war, nether vs, 000 player, school smp | 6 | 77,144,257 | 12,857,376 | 100,000 Player Minecraft War: Nether VS Overworld |
+| 55 | game, gamedev, gamedev indie, game devlog, dani | 4 | 59,262,745 | 14,815,686 | I Secretly Made a Viral Game |
+| 4 | mv, dexx, abm, 오토마치, special film | 15 | 54,109,879 | 3,607,325 | ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film |
+| 3 | ate chapter, tyler snowi, chapter roblox, voice, acting ate | 17 | 53,282,102 | 3,134,241 | ONE PIECE FILM GOD VALLEY Teaser Trailer |
+| 12 | blox fruits, admin, fruits update, venom rework, zioles | 12 | 39,035,726 | 3,252,977 | VENOM REWORK TRAILER + SHOWCASE \| Blox Fruits |
+| 20 | m8 world, mlbb m8, world championship, esports, m8 wildcard | 10 | 32,063,839 | 3,206,384 | Minecraft Speedrunner VS 6 Hunters FINALE REMATCH |
+| 23 | ragdoll kill, ragdoll roblox, barlo ratto, ducko barney, freaky ragdoll | 9 | 25,517,020 | 2,835,224 | Never Kill This Ragdoll.. |
+| 44 | kubz scouts, chris reinacher, david harbour, cooper tomlinson, features ghosts | 5 | 24,603,894 | 4,920,779 | ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7 |
+| 35 | caro kann, gothamchess caro, gothamchess gothamchess, vienna, openings gothamchess | 6 | 23,223,154 | 3,870,526 | Hollow Knight: Silksong - Steelslayer Teaser |
+| 7 | holy, gaelic whispers, celtic christmas, carols, psalm 16 | 14 | 21,433,090 | 1,530,935 | O Holy Night – A Powerful & Heavenly Christmas Worship Song |
+| 17 | songs time, disco christmas, 100 christmas, songs christmas, songs playlist | 10 | 20,156,660 | 2,015,666 | Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music |
+| 21 | snacks vending, richlev rich, react, china officialrichlev, gets | 10 | 16,046,561 | 1,604,656 | POOR to RICH 💸 |
+| 39 | dream wifies, wifies matchbox, arg matchbox, matchbox minecraft, m4tchb0x mystery | 6 | 16,007,186 | 2,667,864 | Solving the M4TCHB0X Mystery 2 |
 
 ## Generated Artifacts
 
