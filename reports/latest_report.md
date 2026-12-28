@@ -1,28 +1,28 @@
 # YouTube Trends — Latest BERTopic Report
 
-- **Generated (UTC):** `2026-12-27T06:15:56Z`
-- **Videos analyzed:** `796` across `4` day(s)
-- **Topics found (excluding outliers):** `65`
+- **Generated (UTC):** `2026-12-28T07:11:56Z`
+- **Videos analyzed:** `995` across `5` day(s)
+- **Topics found (excluding outliers):** `81`
 
 ## Top Topics by Total Views
 
 | Topic | Keywords | Videos | Total Views | Avg Views | Sample Title |
 | ---: | --- | ---: | ---: | ---: | --- |
-| 0 | aphmau, glitch, minecraft minecraft, block, roblox tagalog | 148 | 291,831,492 | 1,971,834 | The Legend of Zelda – Official Trailer |
-| 1 | reggae, para bang, tagalog, mariah deborah, sana | 129 | 83,700,755 | 648,843 | Paskong Pinoy 2027 🎁 Tagalog Christmas Medley Nonstop 🎅 Timeless Filipino Holiday Songs |
-| 34 | minecraft server, minecraft war, nether vs, 000 player, school smp | 6 | 77,144,257 | 12,857,376 | 100,000 Player Minecraft War: Nether VS Overworld |
-| 55 | game, gamedev, gamedev indie, game devlog, dani | 4 | 59,262,745 | 14,815,686 | I Secretly Made a Viral Game |
-| 4 | mv, dexx, abm, 오토마치, special film | 15 | 54,109,879 | 3,607,325 | ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film |
-| 3 | ate chapter, tyler snowi, chapter roblox, voice, acting ate | 17 | 53,282,102 | 3,134,241 | ONE PIECE FILM GOD VALLEY Teaser Trailer |
-| 12 | blox fruits, admin, fruits update, venom rework, zioles | 12 | 39,035,726 | 3,252,977 | VENOM REWORK TRAILER + SHOWCASE \| Blox Fruits |
-| 20 | m8 world, mlbb m8, world championship, esports, m8 wildcard | 10 | 32,063,839 | 3,206,384 | Minecraft Speedrunner VS 6 Hunters FINALE REMATCH |
-| 23 | ragdoll kill, ragdoll roblox, barlo ratto, ducko barney, freaky ragdoll | 9 | 25,517,020 | 2,835,224 | Never Kill This Ragdoll.. |
-| 44 | kubz scouts, chris reinacher, david harbour, cooper tomlinson, features ghosts | 5 | 24,603,894 | 4,920,779 | ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7 |
-| 35 | caro kann, gothamchess caro, gothamchess gothamchess, vienna, openings gothamchess | 6 | 23,223,154 | 3,870,526 | Hollow Knight: Silksong - Steelslayer Teaser |
-| 7 | holy, gaelic whispers, celtic christmas, carols, psalm 16 | 14 | 21,433,090 | 1,530,935 | O Holy Night – A Powerful & Heavenly Christmas Worship Song |
-| 17 | songs time, disco christmas, 100 christmas, songs christmas, songs playlist | 10 | 20,156,660 | 2,015,666 | Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music |
-| 21 | snacks vending, richlev rich, react, china officialrichlev, gets | 10 | 16,046,561 | 1,604,656 | POOR to RICH 💸 |
-| 39 | dream wifies, wifies matchbox, arg matchbox, matchbox minecraft, m4tchb0x mystery | 6 | 16,007,186 | 2,667,864 | Solving the M4TCHB0X Mystery 2 |
+| 2 | pranks, challenge, bedwars wallibear, aphmau minecraft, aphmau pranks | 66 | 167,914,823 | 2,544,164 | Minecraft, But On 1 Superhero Block! |
+| 45 | minecraft server, minecraft war, nether vs, 000 player, school smp | 7 | 91,346,047 | 13,049,435 | 100,000 Player Minecraft War: Nether VS Overworld |
+| 52 | action adventure, legend zelda, game gameplay, fun video, trailer nintendo | 6 | 81,954,825 | 13,659,138 | The Legend of Zelda – Official Trailer |
+| 0 | glitch, family, roblox game, roblox foltyn, ara | 94 | 74,929,740 | 797,125 | Surviving the Night sa PROBINSYA in Roblox |
+| 63 | gamedev, gamedev indie, game, devlog gamedev, devblog dani | 5 | 59,786,361 | 11,957,272 | I Secretly Made a Viral Game |
+| 10 | blox fruits, admin, venom rework, fruits update, noob max | 17 | 50,938,210 | 2,996,365 | VENOM REWORK TRAILER + SHOWCASE \| Blox Fruits |
+| 17 | esports, mlbb m8, m8 world, world championship, wildcard | 13 | 41,024,651 | 3,155,742 | Minecraft Speedrunner VS 6 Hunters FINALE REMATCH |
+| 1 | reggae, para bang, mariah deborah, filipino, songs opm | 90 | 40,427,598 | 449,196 | Paskong Pinoy 2027 🎁 Tagalog Christmas Medley Nonstop 🎅 Timeless Filipino Holiday Songs |
+| 50 | god valley, piece film, film god, toilet 83, 83 episode | 6 | 36,551,249 | 6,091,875 | ONE PIECE FILM GOD VALLEY Teaser Trailer |
+| 53 | holiday ver, hybe labels, pop holiday, labels, film hybe | 6 | 36,427,485 | 6,071,248 | ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film |
+| 32 | ragdoll kill, ragdoll roblox, animal hospital, ducko barney, barlo ratto | 10 | 32,710,199 | 3,271,020 | Never Kill This Ragdoll.. |
+| 51 | barker violet, curry barker, harbour matthew, film ghosts, kubz scouts | 6 | 31,270,729 | 5,211,788 | ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7 |
+| 8 | holy night, gaelic whispers, celtic christmas, psalm 16, christian | 18 | 28,975,437 | 1,609,746 | O Holy Night – A Powerful & Heavenly Christmas Worship Song |
+| 3 | music video, eurodance, eurodance italodiscolover, aimusic, disco official | 36 | 28,056,223 | 779,340 | Firelune – Don’t Tell My Heart ❤️ \| 80s Eurodisco & Italo Disco (Official Music Video) |
+| 16 | best christmas, disco christmas, 100 christmas, songs christmas, retro disco | 13 | 27,299,422 | 2,099,956 | Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music |
 
 ## Generated Artifacts
 
